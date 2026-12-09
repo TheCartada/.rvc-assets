@@ -18,6 +18,14 @@ privado `TheCartada/rvc`.
 O `rvc-window` precisa do `librvcdecode.so`/`rvcdecode.dll` no mesmo diretório
 para a pré-visualização. No Linux, também requer `libX11` e drivers OpenGL.
 
+## Licença do decodificador (LGPL)
+
+O `librvcdecode.so`/`rvcdecode.dll` usa partes do FFmpeg sob LGPL. O código
+correspondente — incluindo `ui/rvc_decode.c`, os scripts de build e as fontes
+do FFmpeg usadas — está disponível mediante solicitação por
+`contato@thecartada.com.br`. A oferta escrita vale por três anos a partir da
+data de cada release.
+
 ## Publicação
 
 Feita pelo workflow `.github/workflows/release.yml` do repositório privado,
